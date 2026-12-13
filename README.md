@@ -1,11 +1,63 @@
-# Simple Calculator
+🧮 Simple Calculator
 
-Basic arithmetic operations with a clean button grid.
+A simple and responsive calculator application built using HTML, CSS, and JavaScript. It performs basic arithmetic operations with a clean and user-friendly interface.
 
-## Files Included
-- `index.html` — Complete markup and interactive JavaScript logic
-- `style.css` — Responsive dark-mode UI styling
+🚀 Live Demo
 
-## Deploy on GitHub Pages
-1. Extract `01-simple-calculator.zip` and push the files to a GitHub repository.
-2. Go to **Settings > Pages**, select the `main` branch and `/ (root)` folder, and click **Save**.
+[Click here to use the Simple Calculator](https://praneethkumar09.github.io/Simple-Calculator/)
+
+✨ Features
+
+- Addition (+)
+- Subtraction (-)
+- Multiplication (×)
+- Division (÷)
+- Clear (C) functionality
+- Responsive user interface
+- Simple and easy-to-use design
+- Instant calculation results
+
+🛠️ Technologies Used
+
+- HTML5 – Structure
+- CSS3 – Styling and layout
+- JavaScript – Calculator functionality
+
+📂 Project Structure
+
+```text
+Simple-Calculator/
+│
+├── index.html
+├── style.css
+├── README.md
+└── LICENSE
+```
+
+💻 How to Run Locally
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/Praneethkumar09/Simple-Calculator.git
+   ```
+
+2. Open the project folder.
+
+3. Open `index.html` in your web browser.
+
+4. Start performing calculations!
+
+🎯 Project Purpose
+
+This project was developed to practice frontend web development concepts, including HTML structure, CSS styling, JavaScript functions, and event handling.
+
+👨‍💻 Author
+
+Praneeth Kumar T
+
+- GitHub: [@Praneethkumar09](https://github.com/Praneethkumar09)
+
+📄 License
+
+This project is licensed under the MIT License.
